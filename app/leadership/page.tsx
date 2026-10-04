@@ -90,7 +90,7 @@ export default function LeadershipPage() {
             <div className="bg-white p-8 border border-gray-100 rounded-xl shadow-sm text-center md:text-left hover:shadow-md transition-shadow">
               <Award className="text-brand-gold mb-4 mx-auto md:mx-0" size={32} />
               <h3 className="font-bold text-brand-navy text-xl mb-3">Community Trust</h3>
-              <p className="text-gray-600 text-sm leading-relaxed">Deeply rooted community values and integrity, guided by the esteemed title of Matawallen Sarin Dawaki Babba.</p>
+              <p className="text-gray-600 text-sm leading-relaxed">Deeply rooted community values and integrity, guided by the esteemed title of Matawallen Sarin Dawaki Babba Gaya.</p>
             </div>
             <div className="bg-white p-8 border border-gray-100 rounded-xl shadow-sm text-center md:text-left hover:shadow-md transition-shadow">
               <Users className="text-brand-green mb-4 mx-auto md:mx-0" size={32} />
