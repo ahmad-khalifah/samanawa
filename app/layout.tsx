@@ -9,6 +9,9 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 export const metadata: Metadata = {
   title: "Samanawa Nigeria Limited | Solar Energy & Power Solutions",
   description: "Samanawa Nigeria Limited provides dependable solar panels, inverters, battery storage, installation, and maintenance in Nigeria.",
+  verification: {
+    google: "YALNPxklj0Cl_x1284VdmoQk0dXc0gLrCsRx20SWBto",
+  },
 };
 
 export default function RootLayout({
