@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #1F8A3B;
+  --color-brand-blue: #0B4DA2;
+  --color-brand-navy: #0A2F6B;
+  --color-brand-dark: #051630;
+  --color-brand-gold: #F9B91A;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0A2F6B;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@utility bg-engineering-grid {
+  background-image: linear-gradient(to right, #0000000a 1px, transparent 1px),
+    linear-gradient(to bottom, #0000000a 1px, transparent 1px);
+  background-size: 40px 40px;
+}
