@@ -2,8 +2,7 @@
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  // Replace with your actual live domain if you add a custom domain later
-  const baseUrl = 'https://samanawa.vercel.app' 
+  const baseUrl = 'https://samanawa.com' 
 
   return [
     {
