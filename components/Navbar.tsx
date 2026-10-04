@@ -28,8 +28,8 @@ export default function Navbar() {
     <nav className={`fixed w-full z-50 transition-all duration-300 border-b border-gray-100 ${isScrolled ? 'bg-white shadow-sm' : 'bg-white/95 backdrop-blur-sm'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center md:justify-between">
         
-        {/* Top Row: Logo & Desktop CTA */}
-        <div className="flex justify-between items-center py-3 md:py-4">
+        {/* Logo Container - Button completely removed */}
+        <div className="flex justify-between items-center py-3 md:py-4 w-full md:w-auto">
           <Link href="/" className="flex items-center gap-3 group">
             <div className="relative overflow-hidden" style={{ width: '40px', height: '40px' }}>
                <Image 
@@ -45,14 +45,9 @@ export default function Navbar() {
               <span className="text-[10px] font-bold text-brand-green tracking-widest uppercase mt-0.5">Nigeria Limited</span>
             </div>
           </Link>
-
-          {/* This button only shows on Desktop */}
-          <Link href="/contact" className="hidden md:block bg-brand-navy hover:bg-brand-blue text-white px-5 py-2.5 rounded-sm text-sm font-medium transition-colors">
-            Request a Quote
-          </Link>
         </div>
 
-        {/* Swipeable Horizontal Links (Always Visible) */}
+        {/* Swipeable Horizontal Links */}
         <div className="flex overflow-x-auto pb-3 md:pb-0 gap-6 md:gap-8 items-center [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
           {navLinks.map((link) => (
             <Link 
@@ -67,10 +62,6 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-          {/* Mobile CTA attached to the end of the scrollable list */}
-          <Link href="/contact" className="md:hidden whitespace-nowrap text-sm font-bold text-brand-blue pr-4">
-            Get a Quote &rarr;
-          </Link>
         </div>
 
       </div>
