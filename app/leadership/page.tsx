@@ -58,7 +58,7 @@ export default function LeadershipPage() {
               
               <div className="text-gray-600 mb-5 text-sm md:text-lg leading-relaxed">
                 <p>
-                  Bringing seasoned business experience to resolving Nigeria's energy deficits. Holding the traditional title of <strong className="text-brand-navy font-bold">Matawallen Sarkin Dawaki Babba</strong>, his leadership prioritizes rigorous technical standards, sustainable system design, and genuine resilience against grid instability.
+                  Bringing seasoned business experience to resolving Nigeria's energy deficits. Holding the traditional title of <strong className="text-brand-navy font-bold">Matawallen Sarkin Dawaki Babba Gaya</strong>, his leadership prioritizes rigorous technical standards, sustainable system design, and genuine resilience against grid instability.
                 </p>
               </div>
 
